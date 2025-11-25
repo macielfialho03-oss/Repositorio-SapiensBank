@@ -1,0 +1,14 @@
+D:\SapiensBank-master\SapiensBank-master\bin\Debug\net9.0\SapiensBank.exe
+D:\SapiensBank-master\SapiensBank-master\bin\Debug\net9.0\SapiensBank.deps.json
+D:\SapiensBank-master\SapiensBank-master\bin\Debug\net9.0\SapiensBank.runtimeconfig.json
+D:\SapiensBank-master\SapiensBank-master\bin\Debug\net9.0\SapiensBank.dll
+D:\SapiensBank-master\SapiensBank-master\bin\Debug\net9.0\SapiensBank.pdb
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\SapiensBank.GeneratedMSBuildEditorConfig.editorconfig
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\SapiensBank.AssemblyInfoInputs.cache
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\SapiensBank.AssemblyInfo.cs
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\SapiensBank.csproj.CoreCompileInputs.cache
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\SapiensBank.dll
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\refint\SapiensBank.dll
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\SapiensBank.pdb
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\SapiensBank.genruntimeconfig.cache
+D:\SapiensBank-master\SapiensBank-master\obj\Debug\net9.0\ref\SapiensBank.dll
